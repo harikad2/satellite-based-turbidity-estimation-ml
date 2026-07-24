@@ -125,18 +125,6 @@ The Normalized Difference Turbidity Index (NDTI) was used to estimate turbidity 
 
 ---
 
-### 📈 Water Area Comparison
-
-#### Area Distribution
-
-![](assets/area_bar_chart.png)
-
-#### Temporal Trend
-
-![](assets/area_line_chart.png)
-
----
-
 ## 🚀 Key Features
 
 - Automated water body extraction
